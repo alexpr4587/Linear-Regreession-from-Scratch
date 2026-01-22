@@ -1,4 +1,4 @@
-# 📉 Linear Regression from Scratch
+# Linear Regression from Scratch
 **A Deep Dive into Optimization and Basic Foundations of Machine Learning**
 
 ## The Motivation
