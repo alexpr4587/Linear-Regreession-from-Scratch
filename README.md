@@ -42,16 +42,16 @@ I learned that high-performance models are built on high-quality data. My `prepr
 
 I stress-tested my library across three specific data environments:
 
-* **Simple Linear: Verifying convergence on clean, 1-feature data.
+* **Simple Linear:** Verifying convergence on clean, 1-feature data.
 
-* **Noisy Data: Proving the robustness of the Normal Equation against high-variance outliers.
+* **Noisy Data:** Proving the robustness of the Normal Equation against high-variance outliers.
 
-* **Multivariate (3D): Demonstrated that my vectorized math scales to N-dimensions by fitting a 3D regression plane.
+* **Multivariate (3D):** Demonstrated that my vectorized math scales to N-dimensions by fitting a 3D regression plane.
 
 ## Key Takeaways
 
-* **Vectorization > Loops: Moving to matrix operations didn't just clean the code; it made it significantly faster.
+* **Vectorization > Loops:** Moving to matrix operations didn't just clean the code; it made it significantly faster.
 
-* **The Power of First Principles: Building this from scratch gave me a level of intuition that you simply can't get from high-level libraries.
+* **The Power of First Principles:** Building this from scratch gave me a level of intuition that you simply can't get from high-level libraries.
 
-* **Scalability Mindset: Designing the Trainer taught me to think about computational cost vs. accuracy—a crucial trade-off in the AI industry.
+* **Scalability Mindset:** Designing the Trainer taught me to think about computational cost vs. accuracy—a crucial trade-off in the AI industry.
